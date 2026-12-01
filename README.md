@@ -1,6 +1,6 @@
 # LegendLab Antares (`lla`)
 
-**Plugin externo opcional para o ecossistema Antares** — criado e mantido pela **NEXUS4 AI Lab (São Paulo e Espírito Santo)** sob licença **MIT** ([LICENSE](LICENSE)), mantendo o núcleo do Antares leve e desacoplado.
+**Plugin externo opcional para o [Framework Antares](https://sandeco.com.br)** (criado pelo **Prof. Dr. Sandeco Macedo**) — desenvolvido e mantido pela **[NEXUS4 AI Lab](https://nexus4.ai)** (São Paulo e Espírito Santo) sob licença **MIT** ([LICENSE](LICENSE)), mantendo o núcleo do Antares leve e desacoplado.
 
 Ele transforma vídeos e áudios em **dados estruturados para agentes de IA** (`.md` com marcas de tempo, `.txt`, `.srt` e `_meta.json`) e produz/revisa **legendas** para vídeos longos e Shorts/Reels, rodando **localmente** em GPU NVIDIA ou CPU com `faster-whisper` (sem custo de API na transcrição).
 
@@ -98,3 +98,10 @@ Copie `.env.example` para `.env` na pasta onde você trabalha ou em `~/.config/l
 - [docs/ARQUITETURA.md](docs/ARQUITETURA.md) — fluxo interno, garantias e pontos de extensão
 - [docs/SOLUCAO_DE_PROBLEMAS.md](docs/SOLUCAO_DE_PROBLEMAS.md) — erros comuns (`av >= 18`, VRAM, CUDA) e benchmarks
 - [docs/ORIGEM_LEGENDLAB.md](docs/ORIGEM_LEGENDLAB.md) — crédito e relação com o projeto base `LegendLab v1.0`
+- [AGRADECIMENTOS_SANDECO.md](AGRADECIMENTOS_SANDECO.md) — dedicatória especial ao Prof. Dr. Sandeco Macedo (criador do Framework Antares)
+
+---
+
+## Sobre a NEXUS4 AI Lab
+
+A **[NEXUS4 AI Lab](https://nexus4.ai)** (São Paulo e Espírito Santo) é um laboratório e camada de descoberta computacional voltado à aplicação de Inteligência Artificial em **biologia e ciências da vida** — integrando evidências, modelos computacionais, governança de dados e validação experimental em frentes como **saúde humana, biologia vegetal, ciência de proteínas, química e computação científica**.

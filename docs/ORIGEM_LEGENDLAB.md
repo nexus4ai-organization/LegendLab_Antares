@@ -1,7 +1,8 @@
 # Origem: relação com o LegendLab
 
+- **Framework Antares:** ecossistema de estúdios multiagentes criado pelo **[Prof. Dr. Sandeco Macedo](https://sandeco.com.br)**.
 - **LegendLab:** suíte original da **NEXUS4 AI Lab**, versão `1.0` (commit `8c73e09`).
-- **LegendLab Antares (`legendlab-antares`):** derivação focada, empacotada de forma standalone e distribuída sob licença **MIT** como plugin/anexo opcional para usuários e estúdios do **Framework Antares**.
+- **LegendLab Antares (`legendlab-antares`):** derivação focada, empacotada de forma standalone e distribuída sob licença **MIT** pela **NEXUS4 AI Lab** como plugin/anexo opcional para usuários e estúdios do **Framework Antares** (sem modificar seu núcleo).
 
 ## Mapa técnico dos módulos
 
