@@ -1,6 +1,14 @@
 # LegendLab Antares (`lla`)
 
+[![Release](https://img.shields.io/github/v/release/nexus4ai-organization/legendlab_antares?label=release&color=1f6feb)](https://github.com/nexus4ai-organization/legendlab_antares/releases)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2ea44f.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab.svg)](pyproject.toml)
+[![Framework Antares](https://img.shields.io/badge/ecossistema-Framework%20Antares%20(Prof.%20Sandeco)-6f42c1.svg)](https://sandeco.com.br)
+[![NEXUS4 AI Lab](https://img.shields.io/badge/mantido%20por-NEXUS4%20AI%20Lab-0a2540.svg)](https://nexus4.ai)
+
 **Plugin externo opcional para o [Framework Antares](https://sandeco.com.br)** (criado pelo **Prof. Dr. Sandeco Macedo**) — desenvolvido e mantido pela **[NEXUS4 AI Lab](https://nexus4.ai)** (São Paulo e Espírito Santo) sob licença **MIT** ([LICENSE](LICENSE)), mantendo o núcleo do Antares leve e desacoplado.
+
+> **Homenagem:** este projeto open-source é também uma forma de gratidão ao **Prof. Dr. Sandeco Macedo**, cuja obra e generosidade abriram caminhos decisivos para a nossa jornada em IA. Leia nossa dedicatória completa em **[AGRADECIMENTOS_SANDECO.md](AGRADECIMENTOS_SANDECO.md)**.
 
 Ele transforma vídeos e áudios em **dados estruturados para agentes de IA** (`.md` com marcas de tempo, `.txt`, `.srt` e `_meta.json`) e produz/revisa **legendas** para vídeos longos e Shorts/Reels, rodando **localmente** em GPU NVIDIA ou CPU com `faster-whisper` (sem custo de API na transcrição).
 
