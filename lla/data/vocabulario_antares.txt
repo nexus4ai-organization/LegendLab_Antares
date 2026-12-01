@@ -1,0 +1,61 @@
+# Vocabulário padrão do Antares: orienta o Whisper na grafia e protege os termos na revisão por IA.
+# Um termo por linha. Linhas com # são comentários. Mantenha curto (os primeiros ~40 termos pesam mais).
+# Para usar um glossário do seu próprio canal/nicho, passe --vocabulario <arquivo.txt>.
+Antares
+Sandeco
+npx
+Claude Code
+Codex
+Gemini CLI
+Antigravity
+backlog
+canal.yaml
+roteiro
+Shorts
+Reels
+Stories
+YouTube
+Instagram
+edge-tts
+Inworld
+ffmpeg
+Whisper
+SPEC
+outliers
+publishAt
+cloudflared
+Pexels
+Pixabay
+provedores.json
+My assets
+Ubersuggest
+OAuth
+Google Cloud
+Meta
+mira
+doctor
+/antares
+/antares-pesquisa
+/antares-roteiro
+/antares-producao
+/antares-pacote
+/antares-publicar
+/antares-instagram
+/antares-analise
+/antares-vidiq
+vidIQ
+auth.mjs
+estilos.mjs
+versao.mjs
+HyperFrames
+Remotion
+Manim
+Editex
+Nimon
+MiniMax
+Kaggle
+Antares Kaggle
+Antares Blender
+Antares Creators
+Blender
+remote-control
